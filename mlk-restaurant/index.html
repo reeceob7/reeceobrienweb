@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MLK Restaurant, Miami</title>
+<meta name="description" content="Home cooked meals in Miami, known for boiled fish and grits. 5931 NW 17th Ave, Miami, FL.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--dom:#7a3e1d;--dom2:#5c2c13;--acc:#f0b84a;--bg:light-dark(#ffffff,#150b05);--ink:light-dark(#14181a,#eef2f2);--soft:light-dark(#faf3ec,#161b1d);--line:light-dark(#0000001a,#ffffff22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Work Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;line-height:1.08;margin:0 0 .4em;font-weight:400}
+h3{font-family:'Work Sans',system-ui,sans-serif;font-weight:700;font-size:19px;line-height:1.3;margin:0 0 .2em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.concept{background:#111;color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.concept b{color:var(--acc)}
+header{position:sticky;top:0;z-index:20;background:var(--dom);color:#fff;transition:box-shadow .3s}
+header.sc{box-shadow:0 6px 24px #0004}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font-family:'DM Serif Display',Georgia,serif;font-size:24px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:15px;opacity:.92}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.b1{background:var(--acc);color:#111}
+.b2{border-color:#fff;color:#fff}
+.b3{background:var(--dom);color:#fff}
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:#fff;overflow:hidden;background:var(--dom2)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000b 0%,#0007 45%,#0000 80%),linear-gradient(180deg,#0000 35%,#000a 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:64px;padding-top:120px}
+.hero h1{font-size:clamp(40px,7vw,76px);max-width:14ch}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:56ch;margin:0 0 26px;opacity:.95}
+.kick{display:inline-block;background:var(--acc);color:#111;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:16px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@keyframes zoom{to{transform:scale(1)}}
+section{padding:84px 0}
+.about{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.about h2,.sec h2{font-size:clamp(32px,4.4vw,50px);color:var(--dom)}
+:root[data-theme=dark] .about h2,:root[data-theme=dark] .sec h2{color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .about h2,:root:not([data-theme=light]) .sec h2{color:var(--ink)}}
+.about figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:11/7.6;box-shadow:0 24px 50px #0003}
+.about figure img{width:100%;height:100%;object-fit:cover}
+.menu{background:var(--soft)}
+.items{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.item{background:var(--bg);border-radius:18px;padding:22px 24px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;border:1px solid var(--line)}
+.item p{margin:0;opacity:.8;font-size:16px}
+.badge{flex:none;background:var(--dom);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.note{font-size:14px;opacity:.75;margin-top:18px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gal button{all:unset;cursor:zoom-in;border-radius:16px;overflow:hidden;aspect-ratio:4/3;display:block}
+.gal button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.05)}
+.visit{background:var(--dom);color:#fff}
+.visit .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.visit h2{font-size:clamp(32px,4.4vw,50px)}
+.card{background:#ffffff14;border:1px solid #ffffff2a;border-radius:20px;padding:26px}
+.card dl{margin:0;display:grid;gap:16px}
+.card dt{font-size:13px;font-weight:700;opacity:.75}
+.card dd{margin:2px 0 0;font-size:19px}
+.card a{text-decoration-color:var(--acc);text-underline-offset:4px}
+.soc{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+footer{background:#111;color:#ddd;font-size:14px;padding:28px 0 90px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--dom);box-shadow:0 -6px 20px #0003}
+.dock a{flex:1}
+.lb{position:fixed;inset:0;z-index:50;background:#000d;display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lb img{max-height:84vh;border-radius:14px}
+.lb button{position:absolute;top:14px;right:14px;min-width:48px;min-height:48px;border-radius:999px;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){nav .hide{display:none}.about,.visit .grid{grid-template-columns:minmax(0,1fr)}.items{grid-template-columns:minmax(0,1fr)}.dock{display:flex}section{padding:60px 0}}
+@media(max-width:560px){nav{display:none}.gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal button:first-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept">Concept design by <b>Reece O'Brien</b>, not the official site. Photos are placeholders.</div>
+<header id="top"><div class="wrap">
+<a class="logo" href="#top">MLK Restaurant</a>
+<nav><a class="hide" href="#about">About</a><a class="hide" href="#menu">Menu</a><a class="hide" href="#photos">Photos</a><a href="#visit">Visit</a></nav>
+</div></header>
+<main>
+<section class="hero" style="padding:0"><img src="img/hero.jpg" alt="A fish fillet with rice, peas and cabbage" width="1600" height="990">
+<div class="wrap"><span class="kick">Home cooked meals in Miami</span><h1>The best boiled fish and grits in town</h1><p>MLK Restaurant specializes in home cooked meals, made the way you remember them.</p>
+<div class="row"><a class="btn b1" href="tel:+13056930303">Call (305) 693-0303</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&amp;query=MLK%20Restaurant%2C%205931%20NW%2017th%20Ave%2C%20Miami%2C%20FL" target="_blank" rel="noopener">Get directions</a></div></div></section>
+<section id="about"><div class="wrap about">
+<div class="reveal"><h2>Cooking like home</h2><p>MLK Restaurant on NW 17th Avenue specializes in home cooked meals.</p><p>Come check out what the kitchen calls the best boiled fish and grits in town, and use in-store pickup to take a meal home.</p><a class="btn b3" href="#menu">See the menu</a></div>
+<figure class="reveal"><img src="img/about.jpg" alt="Crispy fried chicken with a drizzle of honey" loading="lazy" width="1100" height="760"></figure>
+</div></section>
+<section id="menu" class="menu sec"><div class="wrap">
+<h2>House favorites</h2>
+<ul class="items"><li class="item reveal"><div><h3>Boiled fish and grits</h3><p>The house specialty.</p></div><span class=badge>Signature</span></li><li class="item reveal"><div><h3>Home cooked meals</h3><p>Comfort food made fresh.</p></div></li><li class="item reveal"><div><h3>In-store pickup</h3><p>Call ahead and grab it to go.</p></div></li></ul>
+<p class="note">Full menu and prices can go here.</p>
+</div></section>
+<section id="photos" class="sec"><div class="wrap">
+<h2>Comfort on a plate</h2>
+<div class="gal"><button class="reveal" data-src="img/hero.jpg" data-alt="Fish with rice and peas" aria-label="Open photo: Fish with rice and peas"><img src="img/hero.jpg" alt="Fish with rice and peas" loading="lazy"></button><button class="reveal" data-src="img/about.jpg" data-alt="Fried chicken with honey" aria-label="Open photo: Fried chicken with honey"><img src="img/about.jpg" alt="Fried chicken with honey" loading="lazy"></button><button class="reveal" data-src="img/g3.jpg" data-alt="Fried chicken drumsticks" aria-label="Open photo: Fried chicken drumsticks"><img src="img/g3.jpg" alt="Fried chicken drumsticks" loading="lazy"></button></div>
+<p class="note">Photos shown are placeholders and can be swapped for your own.</p>
+</div></section>
+<section id="visit" class="visit"><div class="wrap grid">
+<div class="reveal"><h2>Come hungry</h2><p>Find us at 5931 NW 17th Avenue in Miami. Call ahead for today&#x27;s hours or to order for pickup.</p>
+<div class="row"><a class="btn b1" href="https://www.google.com/maps/search/?api=1&amp;query=MLK%20Restaurant%2C%205931%20NW%2017th%20Ave%2C%20Miami%2C%20FL" target="_blank" rel="noopener">Open in Google Maps</a><a class="btn b2" href="tel:+13056930303">Call us</a></div>
+<div class="soc"><a href="https://www.facebook.com/MLKRESTAURANT" target="_blank" rel="noopener">Facebook</a></div></div>
+<div class="card reveal"><dl><div><dt>Address</dt><dd>5931 NW 17th Ave<br>Miami, FL</dd></div><div><dt>Phone</dt><dd><a href="tel:+13056930303">(305) 693-0303</a></dd></div><div><dt>Email</dt><dd><a href="mailto:mlkrestaurant@gmail.com">mlkrestaurant@gmail.com</a></dd></div><div><dt>Hours</dt><dd>Call for today&#x27;s hours</dd></div></dl></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>&copy; MLK Restaurant</span><span>Concept design by Reece O'Brien, not the official site.</span></div></footer>
+<div class="dock"><a class="btn b1" href="tel:+13056930303">Call</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&amp;query=MLK%20Restaurant%2C%205931%20NW%2017th%20Ave%2C%20Miami%2C%20FL" target="_blank" rel="noopener">Directions</a></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><img id="lbi" alt=""><button id="lbx" aria-label="Close photo">&times;</button></div>
+<script>
+{
+const hd=document.querySelector('header');
+addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+const close=()=>lb.classList.remove('on');
+document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{lbi.src=b.dataset.src;lbi.alt=b.dataset.alt;lb.classList.add('on');document.getElementById('lbx').focus()}));
+document.getElementById('lbx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+}
+</script>
+</body>
+</html>
