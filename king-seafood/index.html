@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Seafood Market &amp; Restaurant, Marathon</title>
+<meta name="description" content="Seafood market and restaurant in Marathon since 2010, with fish and lobster caught daily by local commercial fishermen. Open daily 10am to 9pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--dom:#0b3d6e;--dom2:#06243f;--acc:#d4a72c;--bg:light-dark(#ffffff,#0a1315);--ink:light-dark(#14181a,#eef2f2);--soft:light-dark(#eef6f6,#161b1d);--line:light-dark(#0000001a,#ffffff22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.08;margin:0 0 .4em;font-weight:400}
+h3{font-family:'Inter',system-ui,sans-serif;font-weight:700;font-size:19px;line-height:1.3;margin:0 0 .2em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.concept{background:#111;color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.concept b{color:var(--acc)}
+header{position:sticky;top:0;z-index:20;background:var(--dom);color:#fff;transition:box-shadow .3s}
+header.sc{box-shadow:0 6px 24px #0004}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font-family:'Playfair Display',Georgia,serif;font-size:24px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:15px;opacity:.92}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.b1{background:var(--acc);color:#111}
+.b2{border-color:#fff;color:#fff}
+.b3{background:var(--dom);color:#fff}
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:#fff;overflow:hidden;background:var(--dom2)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000b 0%,#0007 45%,#0000 80%),linear-gradient(180deg,#0000 35%,#000a 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:64px;padding-top:120px}
+.hero h1{font-size:clamp(40px,7vw,76px);max-width:14ch}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:56ch;margin:0 0 26px;opacity:.95}
+.kick{display:inline-block;background:var(--acc);color:#111;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:16px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@keyframes zoom{to{transform:scale(1)}}
+section{padding:84px 0}
+.about{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.about h2,.sec h2{font-size:clamp(32px,4.4vw,50px);color:var(--dom)}
+:root[data-theme=dark] .about h2,:root[data-theme=dark] .sec h2{color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .about h2,:root:not([data-theme=light]) .sec h2{color:var(--ink)}}
+.about figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:11/7.6;box-shadow:0 24px 50px #0003}
+.about figure img{width:100%;height:100%;object-fit:cover}
+.menu{background:var(--soft)}
+.items{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.item{background:var(--bg);border-radius:18px;padding:22px 24px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;border:1px solid var(--line)}
+.item p{margin:0;opacity:.8;font-size:16px}
+.badge{flex:none;background:var(--dom);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.note{font-size:14px;opacity:.75;margin-top:18px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gal button{all:unset;cursor:zoom-in;border-radius:16px;overflow:hidden;aspect-ratio:4/3;display:block}
+.gal button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.05)}
+.visit{background:var(--dom);color:#fff}
+.visit .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.visit h2{font-size:clamp(32px,4.4vw,50px)}
+.card{background:#ffffff14;border:1px solid #ffffff2a;border-radius:20px;padding:26px}
+.card dl{margin:0;display:grid;gap:16px}
+.card dt{font-size:13px;font-weight:700;opacity:.75}
+.card dd{margin:2px 0 0;font-size:19px}
+.card a{text-decoration-color:var(--acc);text-underline-offset:4px}
+.soc{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+footer{background:#111;color:#ddd;font-size:14px;padding:28px 0 90px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--dom);box-shadow:0 -6px 20px #0003}
+.dock a{flex:1}
+.lb{position:fixed;inset:0;z-index:50;background:#000d;display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lb img{max-height:84vh;border-radius:14px}
+.lb button{position:absolute;top:14px;right:14px;min-width:48px;min-height:48px;border-radius:999px;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){nav .hide{display:none}.about,.visit .grid{grid-template-columns:minmax(0,1fr)}.items{grid-template-columns:minmax(0,1fr)}.dock{display:flex}section{padding:60px 0}}
+@media(max-width:560px){nav{display:none}.gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal button:first-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+.card dd{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<div class="concept">Concept design by <b>Reece O'Brien</b>, not the official site. Photos are placeholders.</div>
+<header id="top"><div class="wrap">
+<a class="logo" href="#top">King Seafood</a>
+<nav><a class="hide" href="#about">About</a><a class="hide" href="#menu">Menu</a><a class="hide" href="#photos">Photos</a><a href="#visit">Visit</a></nav>
+</div></header>
+<main>
+<section class="hero" style="padding:0"><img src="img/hero.jpg" alt="Grilled lobster tails seasoned with pepper on a bed of greens" width="1394" height="864">
+<div class="wrap"><span class="kick">Market &amp; Restaurant, Marathon</span><h1>Caught this morning, on your plate tonight</h1><p>A seafood market and casual restaurant in Marathon since 2010, buying fish and lobster daily from local commercial fishermen.</p>
+<div class="row"><a class="btn b1" href="tel:+13057354132">Call (305) 735-4132</a><a class="btn b2" href="https://www.orderkingseafood.com/" target="_blank" rel="noopener">Order online</a></div></div></section>
+<section id="about"><div class="wrap about">
+<div class="reveal"><h2>A market and a kitchen under one roof</h2><p>King Seafood has been part of Marathon since 2010. Local commercial fishermen bring in the fish, lobster tails and seafood every day, and you can take it home from the market or have it cooked in the dining room.</p><p>The kitchen keeps it simple: fresh seafood, cooked the way you like it, grilled, blackened or fried, in a relaxed Keys setting.</p><a class="btn b3" href="#menu">See the menu</a></div>
+<figure class="reveal"><img src="img/about.jpg" alt="Fresh spiny lobster tails on ice at a seafood market" loading="lazy" width="958" height="662"></figure>
+</div></section>
+<section id="menu" class="menu sec"><div class="wrap">
+<h2>Most popular dishes</h2>
+<ul class="items"><li class="item reveal"><div><h3>Whole fish</h3><p>A one-pound whole fresh snapper, seasoned with sea salt and fried.</p></div><span class=badge>Local</span></li><li class="item reveal"><div><h3>Lobster tail</h3><p>A 7 oz Florida lobster tail, grilled, blackened or fried.</p></div><span class=badge>7 oz</span></li><li class="item reveal"><div><h3>Seafood pasta</h3><p>Lobster, shrimp, clams and mussels in a homemade sauce.</p></div></li><li class="item reveal"><div><h3>Conch fritters</h3><p>Homemade, with cocktail sauce on the side.</p></div></li><li class="item reveal"><div><h3>Tuna ceviche</h3><p>Sushi-grade tuna with lime, cilantro, onion, tomato and jalapeño, served with tortilla chips.</p></div></li><li class="item reveal"><div><h3>Shrimp basket</h3><p>Key West pink shrimp, fried, grilled or blackened.</p></div></li><li class="item reveal"><div><h3>Grouper sandwich</h3><p>Fried, grilled or blackened.</p></div></li><li class="item reveal"><div><h3>Cuban sandwich</h3><p>Pork, ham, Swiss cheese, mustard, mayo and pickles on pressed Cuban bread.</p></div></li></ul>
+<p class="note">Prices and the full menu can go right here, with online ordering one tap away.</p>
+</div></section>
+<section id="photos" class="sec"><div class="wrap">
+<h2>From the market</h2>
+<div class="gal"><button class="reveal" data-src="img/hero.jpg" data-alt="Grilled lobster tails on greens" aria-label="Open photo: Grilled lobster tails on greens"><img src="img/hero.jpg" alt="Grilled lobster tails on greens" loading="lazy"></button><button class="reveal" data-src="img/about.jpg" data-alt="Spiny lobster tails on ice" aria-label="Open photo: Spiny lobster tails on ice"><img src="img/about.jpg" alt="Spiny lobster tails on ice" loading="lazy"></button><button class="reveal" data-src="img/g2.jpg" data-alt="Fried shrimp in a small metal basket" aria-label="Open photo: Fried shrimp in a small metal basket"><img src="img/g2.jpg" alt="Fried shrimp in a small metal basket" loading="lazy"></button></div>
+<p class="note">Photos shown are placeholders and can be swapped for your own.</p>
+</div></section>
+<section id="visit" class="visit"><div class="wrap grid">
+<div class="reveal"><h2>Stop by the market</h2><p>We&#x27;re at 10925 Overseas Highway in Marathon, open every day from 10am to 9pm. We&#x27;re proud members of the Greater Marathon Chamber of Commerce.</p>
+<div class="row"><a class="btn b1" href="https://www.google.com/maps/search/?api=1&amp;query=King%20Seafood%20Market%20%26%20Restaurant%2C%2010925%20Overseas%20Hwy%2C%20Marathon%2C%20FL%2033050" target="_blank" rel="noopener">Open in Google Maps</a><a class="btn b2" href="tel:+13057354132">Call us</a></div>
+</div>
+<div class="card reveal"><dl><div><dt>Address</dt><dd>10925 Overseas Hwy<br>Marathon, FL 33050</dd></div><div><dt>Phone</dt><dd><a href="tel:+13057354132">(305) 735-4132</a></dd></div><div><dt>Hours</dt><dd>Every day, 10am to 9pm</dd></div><div><dt>Email</dt><dd><a href="mailto:stonecrabfresh@aol.com">stonecrabfresh@aol.com</a></dd></div></dl></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>&copy; King Seafood</span><span>Concept design by Reece O'Brien, not the official site.</span></div></footer>
+<div class="dock"><a class="btn b1" href="tel:+13057354132">Call</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&amp;query=King%20Seafood%20Market%20%26%20Restaurant%2C%2010925%20Overseas%20Hwy%2C%20Marathon%2C%20FL%2033050" target="_blank" rel="noopener">Directions</a></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><img id="lbi" alt=""><button id="lbx" aria-label="Close photo">&times;</button></div>
+<script>
+{
+const hd=document.querySelector('header');
+addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+const close=()=>lb.classList.remove('on');
+document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{lbi.src=b.dataset.src;lbi.alt=b.dataset.alt;lb.classList.add('on');document.getElementById('lbx').focus()}));
+document.getElementById('lbx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+}
+</script>
+</body>
+</html>
