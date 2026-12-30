@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sea View Estate | Sugarloaf Key, Florida</title>
+<meta name="description" content="Two vacation rental homes on a 5 acre gated estate on the Atlantic Ocean at Mile Marker 17, Sugarloaf Key.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14232b;--muted:#5a6b73;--bg:#fbf8f3;--card:#ffffff;--accent:#0f6e8c;--accent2:#2f9e8f;--line:#e6e0d6;--head:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.concept{background:#14232b;color:#f3efe7;font-size:13px;text-align:center;padding:8px 14px;letter-spacing:.02em}
+.concept b{color:#fff}
+header.nav{position:sticky;top:0;z-index:40;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.brand{font-family:var(--head);font-size:22px;font-weight:600;text-decoration:none;letter-spacing:.01em}
+.brand small{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.links{display:flex;gap:26px;align-items:center}
+.links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff!important;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent)}
+.btn.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.6);backdrop-filter:blur(4px)}
+.btn.line{background:transparent;color:var(--ink)!important;border:1px solid var(--line)}
+.menu{display:none;background:none;border:0;font-size:26px;cursor:pointer;color:var(--ink)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,28,.15) 0%,rgba(10,20,28,.25) 45%,rgba(10,20,28,.78) 100%)}
+.hero .in{position:relative;z-index:2;max-width:1180px;margin:0 auto;width:100%;padding:0 22px 80px}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;opacity:.92}
+.hero h1{font-family:var(--head);font-weight:600;font-size:clamp(40px,7vw,84px);line-height:1.02;margin:14px 0 18px;max-width:900px}
+.hero p.lead{font-size:clamp(17px,2vw,21px);max-width:620px;opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{font-size:13px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35)}
+section{padding:96px 22px}
+.wrap{max-width:1180px;margin:0 auto}
+.kicker{color:var(--accent);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+h2{font-family:var(--head);font-weight:600;font-size:clamp(32px,4.4vw,52px);line-height:1.1;margin:10px 0 18px}
+.sub{color:var(--muted);max-width:680px;font-size:18px}
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.about .ph{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(20,35,43,.45);aspect-ratio:4/3.2}
+.about .ph img{width:100%;height:100%;object-fit:cover}
+.about p+p{margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat b{display:block;font-family:var(--head);font-size:26px;color:var(--accent)}
+.stat span{font-size:14px;color:var(--muted)}
+.alt{background:#f2ede4}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(20,35,43,.45)}
+.card .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);background:color-mix(in srgb,var(--accent2) 12%,white);padding:5px 10px;border-radius:999px}
+.card h3{font-family:var(--head);font-size:26px;font-weight:600;margin:14px 0 8px}
+.card p{color:var(--muted);font-size:16px}
+.card ul{margin-top:14px;list-style:none}
+.card li{font-size:15px;padding:6px 0;border-top:1px dashed var(--line)}
+.amen{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:40px}
+.am{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.am i{flex:none;width:34px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--accent) 14%,white);color:var(--accent);display:grid;place-items:center;font-style:normal;font-weight:700}
+.am b{display:block;font-size:16px}
+.am span{font-size:14px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:40px}
+.gallery button{border:0;padding:0;border-radius:18px;overflow:hidden;cursor:zoom-in;background:#ddd}
+.gallery button:first-child{grid-row:1/3}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery button:hover img{transform:scale(1.05)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.panel h3{font-family:var(--head);font-size:24px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+.row:first-of-type{border-top:0}
+.row span:first-child{color:var(--muted)}
+.row a{text-decoration:none;font-weight:600}
+.map{display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(140deg,var(--accent) 0%,var(--accent2) 100%);color:#fff;border:0}
+.map p{opacity:.92}
+.contact{background:var(--ink);color:#f3efe7;text-align:center}
+.contact h2{color:#fff}
+.contact .sub{color:#c9d2d6;margin:0 auto}
+.contact .cta{justify-content:center}
+footer{background:#0e191f;color:#9fb0b7;font-size:14px;padding:30px 22px;text-align:center}
+footer p+p{margin-top:6px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.on{opacity:1;transform:none}
+.lb{position:fixed;inset:0;background:rgba(8,14,18,.92);display:none;align-items:center;justify-content:center;z-index:90;padding:24px}
+.lb.open{display:flex}
+.lb img{max-height:86vh;border-radius:12px}
+.lb button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
+@media (max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 22px 24px;border-bottom:1px solid var(--line);gap:16px;align-items:flex-start}
+ .links.open{display:flex}
+ .menu{display:block}
+ .about,.visit{grid-template-columns:1fr;gap:30px}
+ .gallery{grid-template-columns:1fr;grid-template-rows:240px 200px 200px}
+ .gallery button:first-child{grid-row:auto}
+ section{padding:70px 20px}
+ .hero{min-height:82vh}
+ .hero .in{padding-bottom:56px}
+ .stats{grid-template-columns:repeat(3,1fr);gap:8px}
+ .stat{padding:12px}
+ .stat b{font-size:21px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept"><b>Concept design by Reece O'Brien, not the official site.</b> A free sample of what a new website could look like.</div>
+<header class="nav"><div class="in">
+ <a class="brand" href="#top">Sea View Estate<small>Sugarloaf Key, Florida Keys</small></a>
+ <button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+ <nav class="links" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+  <a href="#about">About</a><a href="#stay">The homes</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+  <a class="btn" href="tel:+13057458832">Call (305) 745-8832</a>
+ </nav>
+</div></header>
+<main id="top">
+<section class="hero" style="padding:0">
+ <img src="img/hero.jpg" alt="Island and clear water in the Florida Keys">
+ <div class="in">
+  <div class="eyebrow">Mile Marker 17 · Sugarloaf Key</div>
+  <h1>So close to the action, so far from the crowds.</h1>
+  <p class="lead">Two vacation homes on a 5 acre gated tropical estate, right on the Atlantic Ocean and only 15 minutes from Key West.</p>
+  <div class="cta">
+   <a class="btn" href="tel:+13057458832">Call to reserve</a>
+   <a class="btn ghost" href="mailto:seaviewestate@aol.com?subject=Reservation%20question">Email us</a>
+   <a class="btn ghost" href="#stay">See the homes</a>
+  </div>
+  <div class="facts"><span class="chip">5 acre gated estate</span><span class="chip">On the Atlantic Ocean</span><span class="chip">Private dock</span><span class="chip">Pool &amp; tiki bar</span><span class="chip">Weekly &amp; monthly stays</span></div>
+ </div>
+</section>
+<section id="about"><div class="wrap about">
+ <div class="reveal">
+  <div class="kicker">About</div>
+  <h2>A quiet island estate inside the wildlife refuge</h2>
+  <p>Sea View Estate sits directly on the Atlantic Ocean within the Florida Keys National Wildlife Refuge, in a quiet, secluded neighborhood on Sugarloaf Key.</p><p>You&#x27;re about 15 minutes from the shopping and nightlife of Key West and within 5 minutes of some great Keys restaurants, yet the estate is all palms, ocean views and wildlife.</p>
+  <div class="stats"><div class="stat"><b>5</b><span>gated acres</span></div><div class="stat"><b>2</b><span>rental homes</span></div><div class="stat"><b>15 min</b><span>to Key West</span></div></div>
+ </div>
+ <div class="ph reveal"><img src="img/g1.jpg" alt="Palm trees at sunset over the water" loading="lazy"></div>
+</div></section>
+<section id="stay" class="alt"><div class="wrap">
+ <div class="reveal"><div class="kicker">The homes</div><h2>Two homes, both with ocean views</h2><p class="sub">Each home has a spacious deck that looks out over the Atlantic. Call or email for rates and availability.</p></div>
+ <div class="cards"><div class="card reveal"><span class="tag">3 bed · 2 bath</span><h3>The Sand Dollar</h3><p>A round stilt home with a spacious deck overlooking the Atlantic Ocean.</p><ul><li>Three bedrooms, two baths</li><li>Ocean-view deck</li><li>Washer and dryer in the storage room downstairs</li><li>View of the dock from the house</li></ul></div><div class="card reveal"><span class="tag">2 bed · 1 bath</span><h3>The Sea View Cottage</h3><p>A two bedroom, one bath home with its own spacious deck over the water.</p><ul><li>Two bedrooms, one bath</li><li>Deck overlooking the Atlantic</li><li>Pool, tiki bar and dock on the estate</li><li>Great for a quiet family vacation</li></ul></div></div>
+</div></section>
+<section id="amenities"><div class="wrap">
+ <div class="reveal"><div class="kicker">Amenities</div><h2>Everything you need for slow island days</h2></div>
+ <div class="amen"><div class="am reveal"><i>~</i><div><b>Private dock</b><span>Great fishing, and room to moor your outboard boat within view of your home.</span></div></div><div class="am reveal"><i>◎</i><div><b>The pool</b><span>A swimming pool set among the palms.</span></div></div><div class="am reveal"><i>⌂</i><div><b>Tiki bar</b><span>A shaded tiki bar for sunsets and evenings outside.</span></div></div><div class="am reveal"><i>✦</i><div><b>Gated &amp; secluded</b><span>5 private acres in a quiet neighborhood.</span></div></div><div class="am reveal"><i>❀</i><div><b>Wildlife all around</b><span>Inside the Florida Keys National Wildlife Refuge.</span></div></div><div class="am reveal"><i>➜</i><div><b>Easy to explore</b><span>15 minutes to Key West, 5 minutes to restaurants.</span></div></div></div>
+</div></section>
+<section id="gallery" class="alt"><div class="wrap">
+ <div class="reveal"><div class="kicker">Gallery</div><h2>Ocean, palms and sunsets</h2></div>
+ <div class="gallery reveal">
+  <button data-src="img/hero.jpg"><img src="img/hero.jpg" alt="Island and clear water in the Florida Keys" loading="lazy"></button>
+  <button data-src="img/g1.jpg"><img src="img/g1.jpg" alt="Palm trees at sunset over the water" loading="lazy"></button>
+  <button data-src="img/g2.jpg"><img src="img/g2.jpg" alt="Tall palms in a tropical garden" loading="lazy"></button>
+ </div>
+ <p class="note">Photos are placeholders for this concept and can be swapped for your own.</p>
+</div></section>
+<section id="visit"><div class="wrap">
+ <div class="reveal"><div class="kicker">Visit</div><h2>Find us on Sugarloaf Key</h2></div>
+ <div class="visit">
+  <div class="panel reveal">
+   <h3>Contact</h3>
+   <div class="row"><span>Phone</span><a href="tel:+13057458832">(305) 745-8832</a></div>
+   
+   <div class="row"><span>Email</span><a href="mailto:seaviewestate@aol.com">seaviewestate@aol.com</a></div>
+   <div class="row"><span>Address</span><span style="text-align:right">16650 Old State Road 4A, Sugarloaf Key, FL 33042</span></div>
+  </div>
+  <div class="panel map reveal">
+   <div><h3>US 1 at Mile Marker 17</h3><p>On the ocean side of Sugarloaf Key, about 15 minutes from Key West.</p></div>
+   <div class="cta"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=16650+Old+State+Road+4A+Sugarloaf+Key+FL+33042" target="_blank" rel="noopener">Get directions</a></div>
+  </div>
+ </div>
+</div></section>
+<section class="contact"><div class="wrap reveal">
+ <div class="kicker" style="color:#f3efe7;opacity:.8">Reservations</div>
+ <h2>Plan your stay at Sea View Estate</h2>
+ <p class="sub">Ask about weekly and monthly rates for The Sand Dollar and The Sea View Cottage.</p>
+ <div class="cta"><a class="btn" href="tel:+13057458832">Call (305) 745-8832</a><a class="btn ghost" href="mailto:seaviewestate@aol.com?subject=Reservation%20question">Email us</a></div>
+</div></section>
+</main>
+<footer>
+ <p>Sea View Estate &middot; 16650 Old State Road 4A, Sugarloaf Key, FL 33042</p>
+ <p>Concept design by Reece O'Brien, not the official site. Photos are placeholders.</p>
+</footer>
+<div class="lb" id="lb"><button aria-label="Close" onclick="this.parentNode.classList.remove('open')">&times;</button><img alt=""></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const lb=document.getElementById('lb');
+document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{lb.querySelector('img').src=b.dataset.src;lb.classList.add('open')}));
+lb.addEventListener('click',ev=>{if(ev.target===lb)lb.classList.remove('open')});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
