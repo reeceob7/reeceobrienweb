@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irish Ayes | Islamorada</title>
+<meta name="description" content="Irish Ayes is a four-bedroom, four-bath canal-front vacation home in Venetian Shores, Islamorada, with a private pool, hot tub and dock.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--main:#0e7c86;--deep:#0b3a45;--acc:#f4b860;--sand:#f3ede3;--ink:#14191c;--mute:#4f5a60;--line:rgba(0,0,0,.1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 'Figtree',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,46px);color:var(--deep)}
+h3{font-size:21px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,100% - 36px);margin-inline:auto}
+.concept{background:var(--deep);color:#fff;font-size:13.5px;text-align:center;padding:8px 14px}
+.concept b{color:var(--acc)}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:20px;text-decoration:none;color:var(--deep)}
+.brand small{display:block;font-family:'Figtree',sans-serif;font-weight:500;font-size:12.5px;color:var(--mute)}
+nav.links{display:flex;gap:22px;align-items:center}
+nav.links a{text-decoration:none;font-weight:500;font-size:15px}
+nav.links a:hover{color:var(--main)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--deep);font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:820px){nav.links a:not(.btn){display:none}}
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 18s ease-out both}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 25%,rgba(0,0,0,.72))}
+.hero .wrap{position:relative;z-index:2;padding:110px 0 64px}
+.hero .kick{font-weight:600;font-size:15px;color:var(--acc);margin-bottom:10px}
+.hero h1{font-size:clamp(40px,7vw,78px);max-width:15ch;color:#fff}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:52ch;color:rgba(255,255,255,.92)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+section{padding:clamp(64px,9vw,110px) 0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,70px);align-items:center}
+.about .pic{border-radius:18px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.about .pic img{width:100%;height:100%;object-fit:cover}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;padding:0;list-style:none}
+.facts li{background:var(--sand);color:var(--deep);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px}
+.feat{background:var(--deep);color:#fff}
+.feat h2{color:#fff}
+.feat .lead{color:rgba(255,255,255,.82);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:26px;transition:transform .25s,background .25s}
+.card:hover{transform:translateY(-4px);background:rgba(255,255,255,.11)}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--deep);display:grid;place-items:center;font-weight:800;margin-bottom:16px;font-family:'Fraunces',serif}
+.card p{color:rgba(255,255,255,.82);margin:0}
+.band{background:var(--sand)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.box{background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line)}
+.box h3{color:var(--deep)}
+.box .big{font-size:20px;font-weight:600;color:var(--deep)}
+.box p{color:var(--mute)}
+.box a.link{color:var(--main);font-weight:600}
+.note{font-size:14px;color:var(--mute)}
+form{display:grid;gap:12px;margin-top:10px}
+label{font-size:14px;font-weight:600;color:var(--deep)}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid #c9d0d3;background:#fff}
+input:focus,textarea:focus{outline:3px solid var(--acc);border-color:var(--main)}
+.sent{display:none;background:var(--sand);padding:12px 14px;border-radius:10px;font-weight:500}
+footer{background:#0f1416;color:rgba(255,255,255,.78);padding:46px 0 34px;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer b{color:#fff;font-family:'Fraunces',serif;font-size:18px}
+.reveal{transition:opacity .8s ease,transform .8s ease}
+.js .reveal:not(.in){opacity:0;transform:translateY(26px)}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}.js .reveal:not(.in){opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept design by Reece O'Brien, not the official site. <b>Photos are placeholders.</b></div>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#top">Irish Ayes<small>Islamorada, Florida Keys</small></a>
+<nav class="links"><a href="#about">About</a><a href="#house">The house</a><a href="#visit">Location</a><a class="btn" href="#contact">Ask about dates</a></nav>
+</div></header>
+<main id="top">
+<section class="hero" style="padding:0"><img src="img/hero.jpg" alt="Waterfront pool deck with palm trees at dusk">
+<div class="wrap"><div class="kick">Venetian Shores, Plantation Key</div><h1>Your own canal-front home in Islamorada</h1><p>Four bedrooms, four baths, a private pool and your own dock, on a canal that reaches both Florida Bay and the Atlantic.</p>
+<div class="cta"><a class="btn" href="#contact">Check your dates</a><a class="btn ghost" href="#house">See the house</a></div></div></section>
+<section class="about" id="about"><div class="wrap">
+<div class="reveal"><h2>Fish the backcountry today, reach the reef tomorrow</h2><p>Irish Ayes sits in Venetian Shores, the quiet canal neighborhood on Plantation Key. The private dock opens onto a canal that runs to Florida Bay on one side and the Atlantic on the other, so you can head out either way without moving the boat.</p><p>The layout suits two couples or a family traveling with grandparents. Snake Creek and the restaurants and galleries along the Overseas Highway are close by.</p><ul class="facts"><li>4 bedrooms</li><li>4 bathrooms</li><li>Sleeps 8</li><li>Private pool and hot tub</li><li>Private dock</li></ul></div>
+<div class="pic reveal"><img src="img/canal.jpg" alt="Aerial view of canal-front homes with boat docks" loading="lazy"></div>
+</div></section>
+<section class="feat" id="house"><div class="wrap">
+<h2 class="reveal">Room for everyone, on the water</h2><p class="lead reveal">Three levels, each with its own balcony, set around a waterfront pool deck.</p>
+<div class="grid"><div class="card reveal"><div class="ic">P</div><h3>Pool and hot tub</h3><p>A private pool on the waterfront deck, with lounge chairs and a hot tub.</p></div><div class="card reveal"><div class="ic">Y</div><h3>Your own dock</h3><p>Tie up right at the house. The canal connects to both the bay and the ocean.</p></div><div class="card reveal"><div class="ic">T</div><h3>Top-floor master suite</h3><p>A suite with a kitchenette, a private balcony and wide views over the water.</p></div><div class="card reveal"><div class="ic">G</div><h3>Ground-level apartment</h3><p>A full apartment with its own kitchen, handy for a second family or couple.</p></div><div class="card reveal"><div class="ic">B</div><h3>Balconies on every level</h3><p>Step outside from any floor of the house for the breeze and the view.</p></div><div class="card reveal"><div class="ic">E</div><h3>Everyday comforts</h3><p>Air conditioning, Wi-Fi, a washer and dryer, parking and a smart TV in the living room.</p></div></div></div></section>
+<section class="band" id="visit"><div class="wrap">
+<h2 class="reveal">Plan your stay</h2>
+<div class="info">
+<div class="box reveal"><h3>Location</h3><p class="big">Venetian Shores</p><p>Islamorada, FL 33036</p><a class="link" href="https://www.google.com/maps/search/?api=1&query=Venetian+Shores%2C+Islamorada%2C+FL+33036" target="_blank" rel="noopener">Get directions</a></div>
+<div class="box reveal"><h3>Availability</h3><p class="big">Ask about your dates</p><p>Call or email to check open dates and rates for your stay.</p></div>
+<div class="box reveal" id="contact"><h3>Contact</h3><p class="big">(703) 979-7000</p><p>Email: <a class="link" href="mailto:kmmkeys@gmail.com">kmmkeys@gmail.com</a></p>
+<form id="f"><label for="nm">Name</label><input id="nm" autocomplete="name" required><label for="em">Email</label><input id="em" type="email" autocomplete="email" required><label for="msg">Your dates and group size</label><textarea id="msg" rows="3" required></textarea><button class="btn" type="submit">Send message</button><div class="sent" id="ok">Thanks! This is a concept preview, so nothing was sent. On the finished site, this form goes straight to your inbox.</div></form>
+</div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><div><b>Irish Ayes</b><br>Venetian Shores, Islamorada, FL 33036</div><div>Concept design by Reece O'Brien, not the official site.<br>Photos are placeholders.</div></div></footer>
+<script>
+{
+document.documentElement.classList.add('js');
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});items.forEach(i=>io.observe(i));}else items.forEach(i=>i.classList.add('in'));
+setTimeout(()=>items.forEach(i=>i.classList.add('in')),2500);
+const f=document.getElementById('f');f.addEventListener('submit',ev=>{ev.preventDefault();document.getElementById('ok').style.display='block';f.reset();});
+}
+</script>
+</body>
+</html>
