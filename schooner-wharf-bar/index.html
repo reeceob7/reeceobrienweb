@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schooner Wharf Bar | Key West, FL (concept design)</title>
+<meta name="description" content="Open-air waterfront bar on Key West&#x27;s Historic Harbor Walk since 1984, with live music, fresh local seafood and a crowd that includes plenty of pets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2ea;--ink:#1d2a30;--muted:#58656b;--accent:#0e6e73;--accent2:#f2b441;--card:#fffaf2;--line:#e4d9c8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.concept{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px;letter-spacing:.02em}
+.concept b{color:var(--accent2)}
+header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .in{max-width:1160px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:16px}
+.brand{font-family:'Fraunces', Georgia, serif;font-size:22px;font-weight:700;text-decoration:none;letter-spacing:.01em}
+.brand small{display:block;font-family:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;font-size:15px;font-weight:600;color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px;font-size:15px;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 24px -10px var(--accent)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px var(--accent)}
+.btn.ghost{background:transparent;border:2px solid currentColor;box-shadow:none;color:#fff}
+.nav .btn{padding:10px 18px;font-size:14px}
+.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,.78) 100%)}
+.hero .in{position:relative;z-index:2;max-width:1160px;margin:auto;width:100%;padding:0 22px 9vh}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--accent2)}
+.hero h1{font-family:'Fraunces', Georgia, serif;font-size:clamp(40px,7vw,84px);line-height:1.02;margin:14px 0 18px;max-width:14ch;font-weight:700}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:560px;opacity:.93}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+section{padding:96px 22px}
+.wrap{max-width:1160px;margin:auto}
+h2{font-family:'Fraunces', Georgia, serif;font-size:clamp(32px,4.4vw,52px);line-height:1.08;margin:10px 0 18px;font-weight:700}
+.lead{font-size:19px;color:var(--muted);max-width:640px}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.split img{border-radius:22px;aspect-ratio:10/7;object-fit:cover;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:40px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+.card .ic{width:46px;height:46px;border-radius:14px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px;margin-bottom:16px}
+.card h3{font-family:'Fraunces', Georgia, serif;font-size:23px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px}
+.panel h3{font-family:'Fraunces', Georgia, serif;font-size:24px;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.row:last-child{border-bottom:0}
+.row span:first-child{color:var(--muted)}
+.panel .btn{margin-top:22px}
+.cta{background:var(--accent);color:#fff;text-align:center;border-radius:28px;padding:70px 26px;margin:0 auto;max-width:1160px}
+.cta h2{color:#fff}
+.cta p{opacity:.92;max-width:560px;margin:0 auto 26px;font-size:18px}
+.cta .btn{background:#fff;color:var(--accent);box-shadow:none}
+footer{padding:46px 22px 60px;text-align:center;color:var(--muted);font-size:14px}
+footer p+p{margin-top:8px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero img{animation:none;transform:none}}
+@media (max-width:860px){
+ .links a:not(.btn){display:none}
+ .split,.visit{grid-template-columns:1fr;gap:34px}
+ section{padding:70px 20px}
+ .hero{min-height:78vh}
+ .row{flex-direction:column;gap:2px}
+}
+</style>
+</head>
+<body>
+<div class="concept">Concept design by Reece O'Brien, <b>not the official site</b> of Schooner Wharf Bar</div>
+<header class="nav"><div class="in">
+ <a class="brand" href="#top">Schooner Wharf Bar<small>Historic Seaport, Key West</small></a>
+ <nav class="links"><a href="#about">About</a><a href="#whats-on">What&#x27;s on</a><a href="#visit">Visit</a><a class="btn" href="tel:+13052929520">Call (305) 292-9520</a></nav>
+</div></header>
+<main id="top">
+<div class="hero">
+ <img src="img/hero.jpg" alt="Open-air waterfront bar at sunset under palm trees">
+ <div class="in">
+  <div class="eyebrow">On the Harbor Walk since 1984</div>
+  <h1>A last little piece of old Key West</h1>
+  <p>An open-air bar at the foot of William Street, with live music, fresh local seafood and harbor breezes from breakfast through late night.</p>
+  <div class="ctas"><a class="btn" href="tel:+13052929520">Call (305) 292-9520</a><a class="btn ghost" href="#whats-on">What&#x27;s on</a></div>
+ </div>
+</div>
+<section id="about"><div class="wrap split">
+ <div class="reveal">
+  <div class="eyebrow">Our story</div>
+  <h2>Funky, open-air and pet-friendly</h2>
+  <p class="lead" style="margin-top:12px">Schooner Wharf Bar has been a Key West institution since 1984. It sits on the Historic Harbor Walk, on the site of the old Singleton Shrimp factory, where the best musicians in the Keys play to locals and visitors alike.</p><p class="lead" style="margin-top:12px">Come for the music, stay for the seafood, and bring the dog. Everyone is welcome here, whatever your station in life.</p>
+  <div class="facts"><span class="chip">Since 1984</span><span class="chip">Live music</span><span class="chip">Local seafood</span><span class="chip">Pets welcome</span><span class="chip">Open-air</span></div>
+ </div>
+ <img class="reveal" src="img/music.jpg" alt="Two musicians playing acoustic guitars at a bar">
+</div></section>
+<section id="whats-on" class="alt"><div class="wrap">
+ <div class="reveal"><div class="eyebrow">Around the wharf</div><h2>Music, seafood and seaport traditions</h2><p class="lead">There is always something going on at the Schooner Wharf.</p></div>
+ <div class="grid"><div class="card reveal"><div class="ic">♪</div><h3>Live music</h3><p>The best musicians in the Keys take the stage throughout the day and into the night.</p></div><div class="card reveal"><div class="ic">✦</div><h3>Galley kitchen</h3><p>Fresh local seafood and island favorites, served from breakfast through late night.</p></div><div class="card reveal"><div class="ic">⚓</div><h3>Seaport events</h3><p>Home of the annual Wreckers Cup Race, plus a lighted boat parade and the Minimal Regatta.</p></div><div class="card reveal"><div class="ic">☀</div><h3>Harbor views</h3><p>An open-air spot right on the water, where boats come and go at the Historic Seaport.</p></div></div>
+</div></section>
+<section id="visit"><div class="wrap">
+ <div class="reveal"><div class="eyebrow">Plan your visit</div><h2>Find us on the Harbor Walk</h2><p class="lead">At the foot of William Street in the Historic Seaport, a short walk from Duval Street.</p></div>
+ <div class="visit">
+  <div class="panel reveal"><h3>Location</h3><div class="row"><span>Address</span><span>202 William Street</span></div><div class="row"><span>City</span><span>Key West, FL 33040</span></div><div class="row"><span>Hours</span><span>Breakfast through late night</span></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=202+William+Street+Key+West+FL+33040">Get directions</a></div>
+  <div class="panel reveal"><h3>Contact</h3><div class="row"><span>Phone</span><span><a href="tel:+13052929520">(305) 292-9520</a></span></div><div class="row"><span>Email</span><span><a href="mailto:schoonerwb@aol.com">schoonerwb@aol.com</a></span></div><div class="row"><span>Music schedule</span><span>Call or email for tonight&#x27;s lineup</span></div><a class="btn" href="mailto:schoonerwb@aol.com">Email us</a></div>
+ </div>
+</div></section>
+<section><div class="cta reveal">
+ <h2>See you at the wharf</h2><p>Grab a seat by the water, order something cold and let the music do the rest.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=202+William+Street+Key+West+FL+33040">Get directions</a>
+</div></section>
+</main>
+<footer>
+ <p>&copy; 2027 Schooner Wharf Bar &middot; Key West, Florida</p>
+ <p>Concept design by Reece O'Brien. Photos are placeholders and will be replaced with your own.</p>
+</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
