@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longtab Charters | Private Florida Keys Charters</title>
+<meta name="description" content="Private fishing, snorkeling, diving, sandbar and sunset charters aboard a 30-foot Hydrocat with Captain Rusty, Summerland Key.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d2230;--muted:#4c6270;--bg:#fbfaf6;--card:#eef5f6;--accent:#0c8a8f;--accent2:#0d3b4f;--head:'Playfair Display',Georgia,serif;--body:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.concept{background:#111;color:#f3f3f3;text-align:center;font-size:13px;padding:8px 14px;letter-spacing:.02em}
+.concept strong{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:16px}
+.brand{font-family:var(--head);font-size:22px;font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:.01em;white-space:nowrap}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--ink);opacity:.85}
+.links a:hover{opacity:1;color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.links a.btn{color:#fff;opacity:1;padding:10px 20px}
+.btn.ghost{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.75);color:#fff}
+.menu-toggle{display:none;background:none;border:0;font-size:26px;cursor:pointer;color:var(--ink)}
+.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08) 20%,rgba(0,0,0,.66) 100%)}
+.hero .in{position:relative;z-index:2;max-width:1160px;margin:0 auto;width:100%;padding:0 22px 88px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:600;opacity:.92;margin-bottom:14px}
+.hero h1{font-family:var(--head);font-size:clamp(40px,7vw,78px);line-height:1.03;font-weight:700;max-width:820px;margin-bottom:18px}
+.hero p{font-size:clamp(17px,2.1vw,21px);max-width:620px;opacity:.95;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.strip{background:var(--accent2);color:#fff}
+.strip .in{max-width:1160px;margin:0 auto;padding:18px 22px;display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;font-size:15px;font-weight:500}
+.strip .in span::before{content:"\2726";margin-right:8px;opacity:.8}
+section{padding:96px 22px}
+.wrap{max-width:1160px;margin:0 auto}
+.kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;margin-bottom:12px}
+h2{font-family:var(--head);font-size:clamp(32px,4.4vw,50px);line-height:1.1;margin-bottom:20px;font-weight:700}
+.lead{font-size:19px;color:var(--muted);max-width:680px}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.split p+p{margin-top:16px}
+.photo{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:10/7;transition:transform .8s ease}
+.photo:hover img{transform:scale(1.04)}
+.facts{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.facts div{border-left:3px solid var(--accent);padding-left:14px}
+.facts b{display:block;font-family:var(--head);font-size:24px}
+.facts small{color:var(--muted);font-size:14px}
+.alt{background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border-radius:18px;padding:30px 28px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 14px 34px -18px rgba(0,0,0,.25);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(0,0,0,.04),0 22px 44px -18px rgba(0,0,0,.3)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px}
+.card h3{font-family:var(--head);font-size:23px;margin-bottom:8px;color:var(--accent2)}
+.card p{color:var(--muted);font-size:16px}
+.note{margin-top:26px;color:var(--muted);font-size:14px;font-style:italic}
+.list{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;list-style:none}
+.list li{padding-left:26px;position:relative}
+.list li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:700}
+.band{position:relative;color:#fff;text-align:center;padding:120px 22px;overflow:hidden}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,40,56,.55),rgba(6,40,56,.78))}
+.band .in{position:relative;z-index:2;max-width:760px;margin:0 auto}
+.band h2{margin-bottom:14px}
+.band p{font-size:19px;opacity:.95;margin-bottom:26px}
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.visit .card h3{font-size:20px}
+.visit .card p{color:var(--ink)}
+.visit .card a{color:var(--accent);font-weight:600;text-decoration:none}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:6px 0;border-bottom:1px dashed rgba(0,0,0,.12)}
+.hours td:last-child{text-align:right;font-weight:600}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+form .full{grid-column:1/-1}
+input,textarea,select{width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid rgba(0,0,0,.14);font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)}
+textarea{min-height:120px;resize:vertical}
+.formmsg{grid-column:1/-1;font-size:14px;color:var(--muted)}
+.thanks{display:none;grid-column:1/-1;background:var(--card);border-radius:12px;padding:16px;font-weight:600}
+footer{background:#0f1416;color:#cfd6d8;padding:56px 22px 40px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer h4{font-family:var(--head);color:#fff;font-size:22px;margin-bottom:8px}
+footer a{color:#fff}
+.fine{max-width:1160px;margin:34px auto 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#9aa5a8}
+.reveal{opacity:1}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none;transform:none}.js .reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:900px){
+ .links{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 0;display:none;box-shadow:0 14px 24px -12px rgba(0,0,0,.2)}
+ .links.open{display:flex}
+ .links a{padding:14px 22px;width:100%}
+ .links a.btn{width:auto;margin:10px 22px;text-align:center}
+ .menu-toggle{display:block}
+ .split{grid-template-columns:1fr;gap:36px}
+ .grid,.visit{grid-template-columns:1fr}
+ section{padding:72px 20px}
+ .hero{min-height:78vh}
+ .hero .in{padding-bottom:64px}
+ form{grid-template-columns:1fr}
+ .list{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="concept"><strong>Concept design by Reece O'Brien, not the official site.</strong> A free sample made for Longtab Charters.</div>
+<header>
+ <nav class="nav">
+  <a class="brand" href="#top">Longtab <span>Charters</span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <div class="links">
+   <a href="#about">About</a><a href="#trips">Trips</a><a href="#visit">Contact info</a>
+   <a class="btn" href="#contact">Plan a Trip</a>
+  </div>
+ </nav>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+ <img src="img/hero.jpg" alt="Catamaran anchored over clear turquoise water">
+ <div class="in">
+  <div class="eyebrow">Summerland Key &middot; Florida Keys</div>
+  <h1>Your own private Florida Keys adventure</h1>
+  <p>Climb aboard our 30' Hydrocat with Captain Rusty to fish, dive, snorkel or just relax on the ocean and backcountry waters of the Keys.</p>
+  <div class="cta">
+   <a class="btn" href="#contact">Request a Date</a>
+   <a class="btn ghost" href="#trips">See the Trips</a>
+  </div>
+ </div>
+</section>
+<div class="strip"><div class="in"><span>Private charters only</span><span>USCG 6-Pack Captain</span><span>Veteran-owned and run</span><span>NOAA Blue Star Operator</span></div></div>
+
+<section id="about">
+ <div class="wrap split">
+  <div class="reveal">
+   <div class="kicker">Meet the crew</div>
+   <h2>Small boat, big days on the water</h2>
+   <p>Longtab Charters is a military veteran-owned and run business supporting all first responders and military. Every trip is private, so the day is built around your group.</p><p><b>Captain Rusty</b> is a USCG 6-Pack Captain and NAUI Dive Master, with over half a decade as a dive instructor and boat captain. First mate <b>Christina</b> grew up on and around the water, learned boating safety from her father's 30 years in the Coast Guard, and brings close to a decade of experience teaching yoga and leading SUP expeditions.</p>
+   <div class="facts"><div><b>30'</b><small>Hydrocat 300C</small></div><div><b>40 MPH</b><small>cruising speed</small></div><div><b>&lt; 3 ft</b><small>draft for the flats</small></div></div>
+  </div>
+  <div class="photo reveal"><img src="img/reef.jpg" alt="Colorful coral reef with tropical fish" loading="lazy"></div>
+ </div>
+</section>
+
+<section id="trips" class="alt">
+ <div class="wrap">
+  <div class="reveal">
+   <div class="kicker">Choose your day</div>
+   <h2>Private trips for every kind of crew</h2>
+   <p class="lead">Tell us what you'd like to do and we'll plan the day around it.</p>
+  </div>
+  <div class="grid"><div class="card reveal"><h3>Fishing</h3><p>Join us for a half or full day of offshore fishing. Mahi, snappers, tuna, sailfish: the Keys have it all.</p></div><div class="card reveal"><h3>Snorkeling</h3><p>Spend some time exploring warm, crystal clear tropical waters surrounded by colorful sea life.</p></div><div class="card reveal"><h3>Scuba Diving</h3><p>Explore the underwater world of the Keys alongside a NAUI Dive Master.</p></div><div class="card reveal"><h3>Sandbar Excursions</h3><p>Soak in the sun or splash in the waves on a picturesque sandbar, only reachable by boat.</p></div><div class="card reveal"><h3>Sunset Cruises</h3><p>Skip the crowded piers and watch the sun set over the waves from your own catamaran.</p></div><div class="card reveal"><h3>Special Occasions</h3><p>Offshore proposals, sandbar ceremonies and anniversary cruises, planned with you.</p></div></div>
+  <div class="reveal" style="margin-top:54px"><div class="kicker">The boat</div><h2 style="font-size:34px">BlondieCat, our 30' Hydrocat 300C</h2><p class="lead">Built for comfort and speed, our twin-hull power catamaran has plenty of seating and cruises at 40 MPH while drafting less than 3 feet.</p><ul class="list"><li>Marine bathroom</li><li>Easy-entry dive ladder</li><li>Outriggers and live well</li><li>Two 50-gallon fish boxes</li><li>Tuna spotting tower</li><li>5 dry storage compartments</li><li>8-speaker JL Audio sound system</li></ul></div>
+ </div>
+</section>
+
+<section class="band">
+ <img src="img/hero.jpg" alt="" loading="lazy">
+ <div class="in reveal">
+  <h2>Caring for the reef we love</h2>
+  <p>Longtab Charters is proud to be a NOAA Blue Star Operator, championing responsible diving and fishing so the Keys stay healthy for generations to come.</p>
+  <a class="btn" href="#contact">Plan Your Charter</a>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <div class="reveal">
+   <div class="kicker">Plan your trip</div>
+   <h2>Let's get you on the water</h2>
+  </div>
+  <div class="visit">
+   <div class="card reveal"><h3>Where to find us</h3><p>24449 Caribbean Dr W<br>Summerland Key, FL 33042</p><p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=24449+Caribbean+Dr+W+Summerland+Key+FL+33042" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+   <div class="card reveal"><h3>Hours</h3><p>All trips are private and by reservation. Reach out with your dates and we'll find a time that works.</p></div>
+   <div class="card reveal"><h3>Get in touch</h3><p><a href="tel:+16036880303">(603) 688-0303</a><br><a href="mailto:longtabcharters@gmail.com">longtabcharters@gmail.com</a></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="alt">
+ <div class="wrap split">
+  <div class="reveal">
+   <div class="kicker">Request a date</div>
+   <h2>Tell us about your trip</h2>
+   <p class="lead">Share your dates, group size and what you'd like to do. We'll reply to confirm availability.</p>
+  </div>
+  <form class="reveal" onsubmit="event.preventDefault();this.querySelector('.thanks').style.display='block';">
+   <input placeholder="Your name" required><input type="email" placeholder="Email" required><input type="tel" placeholder="Phone"><input type="date" aria-label="Preferred date"><select class="full" aria-label="Trip type"><option>Fishing</option><option>Snorkeling</option><option>Scuba diving</option><option>Sandbar excursion</option><option>Sunset cruise</option><option>Special occasion</option></select><textarea class="full" placeholder="Group size and anything we should know"></textarea>
+   <div class="full"><button class="btn" type="submit">Send Request</button></div>
+   <div class="thanks">Thanks! On the finished site, this request would go straight to your inbox.</div>
+   <div class="formmsg">Sample form for this concept: nothing is sent.</div>
+  </form>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div><h4>Longtab Charters</h4><p>Private charters aboard a 30' Hydrocat. Veteran-owned and run.</p></div>
+  <div><p>24449 Caribbean Dr W, Summerland Key, FL 33042</p><p><a href="tel:+16036880303">(603) 688-0303</a> &middot; <a href="mailto:longtabcharters@gmail.com">longtabcharters@gmail.com</a></p></div>
+ </div>
+ <div class="fine">Concept design by Reece O'Brien, not the official site. Photos are placeholders and can be swapped for your own.</div>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+var t=document.querySelector('.menu-toggle'),l=document.querySelector('.links');
+t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){l.classList.remove('open')})});
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('on')});
+</script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boat House Bar &amp; Grill | Waterfront Dining in Key West</title>
+<meta name="description" content="Boat House Bar & Grill on Margaret Street in Key West: waterfront seafood, steaks and island dishes with harbor views and a daily happy hour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#102028;--muted:#52636b;--bg:#fbfbf8;--card:#eaf1f2;--accent:#c8462f;--accent2:#0f3d52;--head:'Fraunces',Georgia,serif;--body:'Outfit',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.concept{background:#111;color:#f3f3f3;text-align:center;font-size:13px;padding:8px 14px;letter-spacing:.02em}
+.concept strong{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:16px}
+.brand{font-family:var(--head);font-size:22px;font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:.01em;white-space:nowrap}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--ink);opacity:.85}
+.links a:hover{opacity:1;color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.links a.btn{color:#fff;opacity:1;padding:10px 20px}
+.btn.ghost{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.75);color:#fff}
+.menu-toggle{display:none;background:none;border:0;font-size:26px;cursor:pointer;color:var(--ink)}
+.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08) 20%,rgba(0,0,0,.66) 100%)}
+.hero .in{position:relative;z-index:2;max-width:1160px;margin:0 auto;width:100%;padding:0 22px 88px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:600;opacity:.92;margin-bottom:14px}
+.hero h1{font-family:var(--head);font-size:clamp(40px,7vw,78px);line-height:1.03;font-weight:700;max-width:820px;margin-bottom:18px}
+.hero p{font-size:clamp(17px,2.1vw,21px);max-width:620px;opacity:.95;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.strip{background:var(--accent2);color:#fff}
+.strip .in{max-width:1160px;margin:0 auto;padding:18px 22px;display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;font-size:15px;font-weight:500}
+.strip .in span::before{content:"\2726";margin-right:8px;opacity:.8}
+section{padding:96px 22px}
+.wrap{max-width:1160px;margin:0 auto}
+.kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;margin-bottom:12px}
+h2{font-family:var(--head);font-size:clamp(32px,4.4vw,50px);line-height:1.1;margin-bottom:20px;font-weight:700}
+.lead{font-size:19px;color:var(--muted);max-width:680px}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.split p+p{margin-top:16px}
+.photo{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:10/7;transition:transform .8s ease}
+.photo:hover img{transform:scale(1.04)}
+.facts{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.facts div{border-left:3px solid var(--accent);padding-left:14px}
+.facts b{display:block;font-family:var(--head);font-size:24px}
+.facts small{color:var(--muted);font-size:14px}
+.alt{background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border-radius:18px;padding:30px 28px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 14px 34px -18px rgba(0,0,0,.25);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(0,0,0,.04),0 22px 44px -18px rgba(0,0,0,.3)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px}
+.card h3{font-family:var(--head);font-size:23px;margin-bottom:8px;color:var(--accent2)}
+.card p{color:var(--muted);font-size:16px}
+.note{margin-top:26px;color:var(--muted);font-size:14px;font-style:italic}
+.list{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;list-style:none}
+.list li{padding-left:26px;position:relative}
+.list li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:700}
+.band{position:relative;color:#fff;text-align:center;padding:120px 22px;overflow:hidden}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,61,82,.5),rgba(10,28,38,.82))}
+.band .in{position:relative;z-index:2;max-width:760px;margin:0 auto}
+.band h2{margin-bottom:14px}
+.band p{font-size:19px;opacity:.95;margin-bottom:26px}
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.visit .card h3{font-size:20px}
+.visit .card p{color:var(--ink)}
+.visit .card a{color:var(--accent);font-weight:600;text-decoration:none}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:6px 0;border-bottom:1px dashed rgba(0,0,0,.12)}
+.hours td:last-child{text-align:right;font-weight:600}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+form .full{grid-column:1/-1}
+input,textarea,select{width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid rgba(0,0,0,.14);font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)}
+textarea{min-height:120px;resize:vertical}
+.formmsg{grid-column:1/-1;font-size:14px;color:var(--muted)}
+.thanks{display:none;grid-column:1/-1;background:var(--card);border-radius:12px;padding:16px;font-weight:600}
+footer{background:#0f1416;color:#cfd6d8;padding:56px 22px 40px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer h4{font-family:var(--head);color:#fff;font-size:22px;margin-bottom:8px}
+footer a{color:#fff}
+.fine{max-width:1160px;margin:34px auto 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#9aa5a8}
+.reveal{opacity:1}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none;transform:none}.js .reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:900px){
+ .links{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 0;display:none;box-shadow:0 14px 24px -12px rgba(0,0,0,.2)}
+ .links.open{display:flex}
+ .links a{padding:14px 22px;width:100%}
+ .links a.btn{width:auto;margin:10px 22px;text-align:center}
+ .menu-toggle{display:block}
+ .split{grid-template-columns:1fr;gap:36px}
+ .grid,.visit{grid-template-columns:1fr}
+ section{padding:72px 20px}
+ .hero{min-height:78vh}
+ .hero .in{padding-bottom:64px}
+ form{grid-template-columns:1fr}
+ .list{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="concept"><strong>Concept design by Reece O'Brien, not the official site.</strong> A free sample made for Boat House Bar &amp; Grill.</div>
+<header>
+ <nav class="nav">
+  <a class="brand" href="#top">Boat House <span>Bar &amp; Grill</span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <div class="links">
+   <a href="#about">About</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
+   <a class="btn" href="#contact">Get in Touch</a>
+  </div>
+ </nav>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+ <img src="img/hero.jpg" alt="Boats in a harbor at sunset">
+ <div class="in">
+  <div class="eyebrow">Key West &middot; On the harbor</div>
+  <h1>Seafood and sunsets on the Key West harbor</h1>
+  <p>Fresh seafood, hand-cut steaks and island-inspired dishes with views of the marina at the end of Margaret Street.</p>
+  <div class="cta">
+   <a class="btn" href="#contact">Plan Your Visit</a>
+   <a class="btn ghost" href="#menu">See the Menu</a>
+  </div>
+ </div>
+</section>
+<div class="strip"><div class="in"><span>Waterfront dining</span><span>Daily happy hour</span><span>Fresh oysters</span><span>Harbor views</span></div></div>
+
+<section id="about">
+ <div class="wrap split">
+  <div class="reveal">
+   <div class="kicker">On the water</div>
+   <h2>A relaxed spot with a view of the boats</h2>
+   <p>Boat House Bar &amp; Grill sits at the end of Margaret Street on the Key West harbor. It's a lively, casual place for lunch, dinner or evening cocktails, with views of the yachts and fishing boats coming in.</p><p>Come for the seafood, stay for the happy hour, and watch the harbor go by.</p>
+   <div class="facts"><div><b>Daily</b><small>happy hour</small></div><div><b>Harbor</b><small>views</small></div><div><b>Lunch</b><small>&amp; dinner</small></div></div>
+  </div>
+  <div class="photo reveal"><img src="img/oysters.jpg" alt="Fresh oysters on crushed ice" loading="lazy"></div>
+ </div>
+</section>
+
+<section id="menu" class="alt">
+ <div class="wrap">
+  <div class="reveal">
+   <div class="kicker">What we serve</div>
+   <h2>Seafood, steaks and island flavor</h2>
+   <p class="lead">A few things guests love. Sample items shown; your full, current menu goes here.</p>
+  </div>
+  <div class="grid"><div class="card reveal"><h3>Fresh Oysters</h3><p>A happy hour favorite, shucked and served cold.</p></div><div class="card reveal"><h3>Coconut Shrimp</h3><p>Crispy, golden and made for sharing.</p></div><div class="card reveal"><h3>Conch Fritters &amp; Chowder</h3><p>Key West classics, done right.</p></div><div class="card reveal"><h3>Pan-Seared Grouper</h3><p>Local fish finished with a lobster cream sauce.</p></div><div class="card reveal"><h3>Hand-Cut Steaks</h3><p>For the land lovers at the table.</p></div><div class="card reveal"><h3>Happy Hour</h3><p>Daily specials on oysters, shrimp and drinks.</p></div></div>
+  
+ </div>
+</section>
+
+<section class="band">
+ <img src="img/hero.jpg" alt="" loading="lazy">
+ <div class="in reveal">
+  <h2>Happy hour on the harbor</h2>
+  <p>Daily specials on fresh oysters, shrimp and drinks, with the boats right outside.</p>
+  <a class="btn" href="#contact">Get in Touch</a>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <div class="reveal">
+   <div class="kicker">Visit</div>
+   <h2>Find us on the harbor</h2>
+  </div>
+  <div class="visit">
+   <div class="card reveal"><h3>Where to find us</h3><p>220 Margaret St<br>Key West, FL 33040<br>At the end of Margaret Street</p><p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=220+Margaret+St+Key+West+FL+33040" target="_blank" rel="noopener">Get directions &rarr;</a></p></div>
+   <div class="card reveal"><h3>Hours</h3><table class="hours"><tr><td>Monday to Sunday</td><td>11 AM to 10 PM</td></tr></table><p style="margin-top:10px;font-size:14px;color:var(--muted)">Happy hour daily. Holiday hours may vary.</p></div>
+   <div class="card reveal"><h3>Get in touch</h3><p><a href="mailto:boathousekeywest@gmail.com">boathousekeywest@gmail.com</a><br>Follow along on Facebook for specials.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="alt">
+ <div class="wrap split">
+  <div class="reveal">
+   <div class="kicker">Groups &amp; questions</div>
+   <h2>Bringing a group?</h2>
+   <p class="lead">Send us a note about your group, date and time, and we'll get back to you.</p>
+  </div>
+  <form class="reveal" onsubmit="event.preventDefault();this.querySelector('.thanks').style.display='block';">
+   <input placeholder="Your name" required><input type="email" placeholder="Email" required><input type="date" aria-label="Date"><input placeholder="Number of guests"><textarea class="full" placeholder="Your message"></textarea>
+   <div class="full"><button class="btn" type="submit">Send Message</button></div>
+   <div class="thanks">Thanks! On the finished site, this request would go straight to your inbox.</div>
+   <div class="formmsg">Sample form for this concept: nothing is sent.</div>
+  </form>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div><h4>Boat House Bar &amp; Grill</h4><p>Waterfront seafood, steaks and cocktails on the Key West harbor.</p></div>
+  <div><p>220 Margaret St, Key West, FL 33040</p><p><a href="mailto:boathousekeywest@gmail.com">boathousekeywest@gmail.com</a></p></div>
+ </div>
+ <div class="fine">Concept design by Reece O'Brien, not the official site. Photos are placeholders and can be swapped for your own.</div>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+var t=document.querySelector('.menu-toggle'),l=document.querySelector('.links');
+t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){l.classList.remove('open')})});
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('on')});
+</script>
+</body>
+</html>
